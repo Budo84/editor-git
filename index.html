@@ -191,6 +191,61 @@ window.MathJax = {
   .custom-block-title{font-weight:800;margin-bottom:.4rem;display:block}
   .custom-block.tip{border-color:#10b981;background:#ecfdf5} .custom-block.warning{border-color:#f59e0b;background:#fffbeb}
   .custom-block.danger{border-color:#ef4444;background:#fef2f2} .custom-block.info{border-color:#3b82f6;background:#eff6ff}
+
+  /* ============ GESTISCI ARTICOLI ============ */
+  .chip-violet{background:#f5f3ff;color:#6d28d9;border-color:#ddd6fe}
+  #rnScr{position:fixed;inset:0;z-index:40;background:var(--bg);overflow:auto;-webkit-overflow-scrolling:touch;display:none;
+    color:var(--text);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  #rnScr *{box-sizing:border-box}
+  #rnScr .rn-top{position:sticky;top:0;z-index:2;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:calc(10px + env(safe-area-inset-top)) 14px 10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  #rnScr .rn-top b{font-size:16px;margin-right:4px}
+  #rnScr input[type=search],#rnScr select,#rnScr .rn-in{padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--text);font:inherit;font-size:14px}
+  #rnScr input[type=search]{flex:1 1 220px;min-width:0}
+  #rnScr .rn-top select{flex:0 1 auto;max-width:100%}
+  #rnScr .rn-btn{display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--text);
+    font:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+  #rnScr .rn-btn:hover{background:#f8fafc}
+  #rnScr .rn-btn.sm{padding:5px 9px;font-size:12.5px}
+  #rnScr .rn-btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+  #rnScr .rn-btn.pri:hover{background:var(--brand-d)}
+  #rnScr .rn-btn:disabled{opacity:.5;cursor:default}
+  #rnScr .rn-wrap{max-width:880px;margin:0 auto;padding:14px}
+  #rnScr .rn-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+  #rnScr .rn-card.ch{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand)}
+  #rnScr .rn-tags{font-size:12.5px;color:var(--muted);margin-bottom:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  #rnScr .rn-tag{border-radius:6px;padding:1px 7px;background:#f1f5f9;border:1px solid var(--line)}
+  #rnScr .rn-tag.ar{background:#e0f2fe;border-color:#bae6fd;color:#075985}
+  #rnScr .rn-tag.mb{background:#dcfce7;border-color:#bbf7d0;color:#166534}
+  #rnScr .rn-tag.dr{background:#fef3c7;border-color:#fde68a;color:#92400e}
+  #rnScr label.rn-lb{display:block;font-size:11.5px;color:var(--muted);margin:8px 0 2px;font-weight:600}
+  #rnScr .rn-in{width:100%}
+  #rnScr .rn-in.mono{font-family:var(--mono);font-size:13px}
+  #rnScr .rn-row{display:flex;gap:6px;flex-wrap:wrap}
+  #rnScr .rn-row .rn-in{flex:1 1 220px;width:auto;min-width:0}
+  #rnScr .rn-meta{margin-top:10px;display:grid;gap:8px;border-top:1px dashed var(--line);padding-top:10px}
+  #rnScr .rn-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:#f8fafc;font-size:13px;cursor:pointer}
+  #rnScr .rn-chip input{width:16px;height:16px}
+  #rnScr .rn-cover{width:160px;max-width:45vw;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:#f1f5f9}
+  #rnScr .rn-cover.sel{border:2px solid var(--brand)}
+  #rnScr .rn-thumbs{display:flex;flex-wrap:wrap;gap:8px}
+  #rnScr .rn-th{position:relative;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#f1f5f9;cursor:pointer;width:104px;aspect-ratio:16/9}
+  #rnScr .rn-th.sel{border:2px solid var(--brand)}
+  #rnScr .rn-th img{width:100%;height:100%;object-fit:cover;display:block}
+  #rnScr .rn-th span{position:absolute;left:3px;bottom:3px;background:rgba(0,0,0,.7);color:#fff;font-size:10px;padding:1px 5px;border-radius:5px}
+  #rnScr .rn-foot{position:fixed;left:0;right:0;bottom:0;z-index:3;background:var(--surface);border-top:1px solid var(--line);
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:12px;justify-content:flex-end;align-items:center;box-shadow:0 -4px 14px rgba(15,23,42,.06)}
+  #rnScr .rn-foot span{color:var(--muted);font-size:12px;flex:1;min-width:0}
+  #rnScr .rn-mute{color:var(--muted);font-size:13px}
+  @media (max-width:640px){
+    #rnScr .rn-foot span{display:none}
+    #rnScr .rn-foot .rn-btn{flex:1;justify-content:center}
+    #rnScr .rn-top select{flex:1 1 45%}
+    #rnScr .rn-top{position:static}
+    #rnScr .rn-foot .rn-back{flex:0 0 auto}
+  }
+  #rnBusy{position:fixed;inset:0;z-index:45;background:rgba(255,255,255,.75);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);
+    display:none;align-items:center;justify-content:center;font-weight:700;color:var(--brand);font-size:15px}
 </style>
 </head>
 <body class="app">
@@ -226,6 +281,7 @@ window.MathJax = {
 <button class="chip chip-blue" onclick="openMetaModal()">📝 Dati</button>
 <button class="chip chip-amber" onclick="openModal('media-modal')">📷 Media</button>
 <button class="chip chip-slate" onclick="openFileManager()">📂 File</button>
+<button class="chip chip-violet" onclick="openGestisci()" title="Gestisci gli articoli del sito: nome, titolo, categorie, classi, bozza/pubblicato, copertina (un solo commit)">✏️ Gestisci</button>
 <a class="chip chip-indigo" href="tools.html">🛠️ Strumenti</a>
 <a class="chip chip-teal" href="offline-editor/markbud.html" target="_blank" title="Apri Editor Offline">💻 Offline</a>
 <button class="chip chip-red only-xs" onclick="deleteFile()" title="Elimina file">🗑️ Elimina</button>
@@ -241,7 +297,7 @@ window.MathJax = {
 <button onclick="suggestNextNumber()" class="w-full bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 rounded-lg px-3 py-2 text-xs font-bold flex items-center justify-center gap-2">🔢 Suggerisci numero lezione (in base alla Categoria)</button>
 <div><label class="block text-xs font-bold text-gray-500 uppercase">Descrizione</label><textarea id="meta-desc" rows="2" class="w-full border rounded px-3 py-2"></textarea></div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div><label class="block text-xs font-bold text-gray-500 uppercase">Categoria</label><select id="meta-cat" class="w-full border rounded px-3 py-2 bg-white"><option value="Microbit">Microbit</option><option value="Arduino">Arduino</option><option value="Mbot">Mbot</option><option value="Scratch">Scratch</option><option value="Elettronica">Elettronica</option><option value="Officina-Robotica">Officina-Robotica</option></select></div>
+<div><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Categorie <span class="normal-case font-normal text-gray-400">(puoi sceglierne più di una)</span></label><div id="meta-cat-box" class="flex flex-wrap gap-x-3 gap-y-1 bg-white border rounded px-3 py-2"><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="cat-opt" value="Microbit" class="rounded text-blue-600" checked> Microbit</label><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="cat-opt" value="Arduino" class="rounded text-blue-600"> Arduino</label><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="cat-opt" value="Mbot" class="rounded text-blue-600"> Mbot</label><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="cat-opt" value="Scratch" class="rounded text-blue-600"> Scratch</label><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="cat-opt" value="Elettronica" class="rounded text-blue-600"> Elettronica</label><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="cat-opt" value="Officina-Robotica" class="rounded text-blue-600"> Officina-Robotica</label></div></div>
 <div><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Target Classe</label><div class="flex flex-wrap gap-2 bg-white border rounded px-3 py-2"><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="target-opt" value="1" class="rounded text-blue-600"> 1</label><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="target-opt" value="2" class="rounded text-blue-600"> 2</label><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="target-opt" value="3" class="rounded text-blue-600"> 3</label><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="target-opt" value="Elementari" class="rounded text-blue-600"> Elem</label><label class="flex items-center gap-1 text-sm"><input type="checkbox" name="target-opt" value="Tutti" class="rounded text-blue-600"> Tutti</label></div></div>
 </div>
 <div class="grid grid-cols-2 gap-4"><div><label class="block text-xs font-bold text-gray-500 uppercase">Data</label><input type="date" id="meta-date" class="w-full border rounded px-3 py-2"></div><div><label class="block text-xs font-bold text-gray-500 uppercase">Bozza</label><select id="meta-draft" class="w-full border rounded px-3 py-2 bg-white"><option value="false">Pubblico</option><option value="true">Bozza</option></select></div></div>
@@ -381,6 +437,21 @@ function setFilePath(path) {
   if (mfp) mfp.value = path;
 }
 
+// --- CATEGORIE MULTIPLE ---
+// In "category" si possono scrivere più categorie separate da virgola (es. "Arduino, Officina-Robotica").
+function parseCats(v) { return String(v || '').replace(/^\[|\]$/g, '').split(',').map(t => t.trim().replace(/^['"]|['"]$/g, '')).filter(Boolean); }
+function getCats() { return Array.from(document.querySelectorAll('input[name="cat-opt"]:checked')).map(c => c.value); }
+function setCats(list) {
+  const box = document.getElementById('meta-cat-box');
+  list.forEach(c => { // categoria nuova (non in elenco): la aggiungiamo per non perderla
+    if (![...box.querySelectorAll('input[name="cat-opt"]')].some(i => i.value.toLowerCase() === c.toLowerCase())) {
+      const l = document.createElement('label'); l.className = 'flex items-center gap-1 text-sm';
+      l.innerHTML = '<input type="checkbox" name="cat-opt" class="rounded text-blue-600"> '; const i = l.querySelector('input'); i.value = c; l.appendChild(document.createTextNode(c)); box.appendChild(l);
+    }
+  });
+  box.querySelectorAll('input[name="cat-opt"]').forEach(i => { i.checked = list.some(c => c.toLowerCase() === i.value.toLowerCase()); });
+}
+
 // Apre il modal "Dati" assicurandosi che il campo "Nome file" mostri il percorso attuale
 // Legge il frontmatter già presente nell'articolo e riempie il modulo "Dati" con i valori esistenti:
 // così riaprendo "Dati" su un articolo già scritto (es. categoria Officina-Robotica) non si cambia nulla per sbaglio.
@@ -400,11 +471,7 @@ function prefillMetaFromText() {
   set('meta-duration', fm.duration !== undefined ? fm.duration : '');
   if (fm.draft) set('meta-draft', fm.draft === 'true' ? 'true' : 'false');
   if (/^\d{4}-\d{2}-\d{2}$/.test(fm.date || '')) set('meta-date', fm.date);
-  if (fm.category) {
-    const sel = document.getElementById('meta-cat');
-    if (![...sel.options].some(o => o.value === fm.category)) sel.add(new Option(fm.category, fm.category)); // categoria nuova: non la perdiamo
-    sel.value = fm.category;
-  }
+  if (fm.category) setCats(parseCats(fm.category));
   if (fm.class_target !== undefined) {
     const toks = fm.class_target.split(',').map(t => t.trim()).filter(Boolean);
     document.querySelectorAll('input[name="target-opt"]').forEach(c => { c.checked = toks.includes(c.value); });
@@ -720,7 +787,9 @@ async function mapLimit(items, limit, fn) {
 async function suggestNextNumber() {
   const creds = getCreds();
   if (!creds.token) return showStatus("Manca il Token (Configurazione, in 📷 Media)", 'error');
-  const cat = document.getElementById('meta-cat').value;
+  const catsSel = getCats();
+  if (!catsSel.length) return showStatus('Scegli almeno una categoria', 'error');
+  const cat = catsSel[0]; // la numerazione segue la prima categoria scelta
   loading(true, "Scansiono le lezioni esistenti...");
   try {
     const dirRes = await fetch(`https://api.github.com/repos/${creds.owner}/${creds.repo}/contents/docs/blog?t=${Date.now()}`, { headers: { 'Authorization': `token ${creds.token}` } });
@@ -740,7 +809,7 @@ async function suggestNextNumber() {
         const fmMatch = content.match(/^---([\s\S]*?)---/);
         if (!fmMatch) return;
         const catMatch = fmMatch[1].match(/category:\s*(.+)/i);
-        if (!catMatch || catMatch[1].trim().toLowerCase() !== cat.toLowerCase()) return;
+        if (!catMatch || !parseCats(catMatch[1]).some(x => x.toLowerCase() === cat.toLowerCase())) return;
         if (wantPlat) {
           const tm = fmMatch[1].match(/^\s*title:\s*(.+)$/mi);
           const artTitle = tm ? tm[1].trim().replace(/^['"]|['"]$/g, '') : '';
@@ -783,6 +852,9 @@ function applyMetadata() {
   const title = titleEl.value.trim();
   if (!title) { showStatus('Scrivi prima il titolo dell\'articolo', 'error'); titleEl.focus(); return; }
   const safeDesc = document.getElementById('meta-desc').value.replace(/'/g, "''");
+  const catList = getCats();
+  if (!catList.length) { showStatus('Scegli almeno una categoria', 'error'); return; }
+  const catValue = catList.length > 1 ? `"${catList.join(', ')}"` : catList[0];
   const checked = Array.from(document.querySelectorAll('input[name="target-opt"]:checked')).map(c=>c.value);
   const target = checked.length > 0 ? checked.join(', ') : 'Tutti';
   const img = document.getElementById('meta-image').value;
@@ -792,7 +864,7 @@ title: ${yamlTitle(title)}
 description: '${safeDesc}'
 draft: ${document.getElementById('meta-draft').value}
 date: ${document.getElementById('meta-date').value}
-category: ${document.getElementById('meta-cat').value}
+category: ${catValue}
 class_target: "${target}"${duration ? `\nduration: ${duration}` : ''}
 image: ${img}
 ---
@@ -1284,6 +1356,254 @@ if ('serviceWorker' in navigator) {
     });
   });
 }
+</script>
+<script>
+
+// ============================================================
+// GESTISCI ARTICOLI
+// Elenco di tutti gli articoli di docs/blog: titolo, nome del file, categorie, classi,
+// stato (bozza/pubblicato) e copertina. Tutte le modifiche partono in UN SOLO commit.
+// (Portata dalla checklist: funziona anche da tablet e smartphone, usa solo GitHub.)
+// ============================================================
+const RN = { rows: [], busy: false, branch: 'main', paths: new Set(), loaded: false };
+const RN_CATS = ["Microbit", "Arduino", "Mbot", "Scratch", "Elettronica", "Officina-Robotica"];
+const RN_CLS = [["1", "1"], ["2", "2"], ["3", "3"], ["Elementari", "Elem"], ["Tutti", "Tutti"]];
+const rn$ = id => document.getElementById(id);
+const rnEsc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const rnBase = p => String(p).split('/').pop();
+const rnSlug = t => String(t).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const rnYq = v => /[:#]|^[\[\]{}&*!|>'"%@`-]/.test(v) ? "'" + v.replace(/'/g, "''") + "'" : v;
+const rnList = v => String(v || "").replace(/^\[|\]$/g, "").split(",").map(t => t.trim().replace(/^['"]|['"]$/g, "").trim()).filter(Boolean);
+const rnSame = (a, b) => a.length === b.length && a.every(x => b.some(y => y.toLowerCase() === x.toLowerCase()));
+const rnSetFm = (fm, k, v) => new RegExp("^" + k + ":", "m").test(fm) ? fm.replace(new RegExp("^" + k + ":.*$", "m"), () => k + ": " + v) : fm + "\n" + k + ": " + v;
+const rnTg = l => l.length ? [...l].sort((x, y) => { const o = v => { const i = RN_CLS.findIndex(k => k[0].toLowerCase() === v.toLowerCase()); return i < 0 ? 99 : i }; return o(x) - o(y) }).join(", ") : "Tutti";
+const rnCatVal = l => l.length > 1 ? '"' + l.join(", ") + '"' : l[0];
+const rnFmSplit = t => { const m = String(t).replace(/^﻿/, "").match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/); return m ? { fm: m[1], body: m[2] } : null };
+const rnNum = r => { const m = (r.title0 || "").match(/^(\d+)\s*-/) || (r.name0 || "").match(/^(\d+)-/); return m ? +m[1] : null };
+const rnPlat = r => {
+  const tt = r.title0 || r.title || "", t = tt + " " + r.name0 + " " + r.cat;
+  const m = tt.match(/\((arduino|micro:?bit)\)\s*$/i); if (m) return /arduino/i.test(m[1]) ? "Arduino" : "micro:bit";
+  const mb = /micro:?bit/i.test(t), ar = /arduino/i.test(t);
+  return mb && !ar ? "micro:bit" : ar && !mb ? "Arduino" : mb && ar ? (/micro:?bit/i.test(r.name0) ? "micro:bit" : "Arduino") : "Altro";
+};
+function rnRepo() { const c = getCreds(); return { token: c.token, full: c.owner + '/' + c.repo, owner: c.owner, repo: c.repo }; }
+const rnRaw = q => `https://raw.githubusercontent.com/${rnRepo().full}/${RN.branch}/` + String(q).split("/").map(encodeURIComponent).join("/");
+const rnImgUrl = v => !v ? "" : /^https?:/i.test(v) ? v : rnRaw("docs/public/" + String(v).replace(/^\/+/, ""));
+const rnImgFolder = r => { const m = String(r.img0 || "").match(/^\/(img\/(?!robotica\/)[^/]+)\/[^/]+$/); return m ? m[1] : "img/copertine" };
+function rnErr(st) { return "GitHub " + st + (st === 401 ? ": token non valido o scaduto" : st === 403 ? ": permessi insufficienti o troppe richieste (riprova tra poco)" : st === 404 ? ": repository o file non trovato" : st === 409 || st === 422 ? ": conflitto, riprova" : "") }
+async function rnApi(method, url, body) {
+  const c = rnRepo();
+  const r = await fetch(url.startsWith('http') ? url : `https://api.github.com/repos/${c.full}/${url}`, {
+    method, cache: 'no-store',
+    headers: Object.assign({ Authorization: 'token ' + c.token, Accept: 'application/vnd.github+json' }, body ? { 'Content-Type': 'application/json' } : {}),
+    body: body ? JSON.stringify(body) : undefined
+  });
+  if (!r.ok) throw Object.assign(new Error(rnErr(r.status)), { status: r.status });
+  return r.json();
+}
+async function rnText(sha) { const b = await rnApi('GET', 'git/blobs/' + sha); return b64DecodeUnicode(String(b.content || '').replace(/\n/g, '')); }
+const rnImgs = t => {
+  const b = String(t).replace(/^---[\s\S]*?\n---\s*\n?/, ""), o = [], add = u => { u = String(u || "").trim().replace(/^<|>$/g, ""); if ((/^\//.test(u) || /^https?:/i.test(u)) && /\.(png|jpe?g|webp|gif|svg|avif)(\?|#|$)/i.test(u) && !o.includes(u)) o.push(u) };
+  let m; const r1 = /!\[[^\]]*\]\(\s*(<[^>]+>|[^)\s]+)/g, r2 = /<img[^>]+src=["']([^"']+)["']/gi;
+  while ((m = r1.exec(b))) add(m[1]); while ((m = r2.exec(b))) add(m[1]); return o.slice(0, 30)
+};
+// Copertina: webp dove il browser lo sa fare (Chrome, Edge, Firefox); su iPad/iPhone (Safari) jpg.
+async function rnImgConv(file) {
+  const u = URL.createObjectURL(file);
+  try {
+    const im = await new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ko(new Error("immagine non leggibile")); i.src = u });
+    const k = Math.min(1, 1280 / im.naturalWidth), w = Math.max(1, Math.round(im.naturalWidth * k)), h = Math.max(1, Math.round(im.naturalHeight * k)), cv = document.createElement("canvas");
+    cv.width = w; cv.height = h; const g = cv.getContext("2d"); g.fillStyle = '#fff'; g.fillRect(0, 0, w, h); g.drawImage(im, 0, 0, w, h);
+    let bl = await new Promise(ok => cv.toBlob(ok, "image/webp", 0.86)), ext = 'webp';
+    if (!bl || bl.type !== "image/webp") { bl = await new Promise(ok => cv.toBlob(ok, "image/jpeg", 0.86)); ext = 'jpg'; }
+    if (!bl) throw new Error("conversione dell'immagine non riuscita");
+    const b64 = await new Promise(ok => { const f = new FileReader(); f.onload = () => ok(String(f.result).split(",")[1]); f.readAsDataURL(bl) });
+    return { b64, url: URL.createObjectURL(bl), size: bl.size, w, h, ext };
+  } finally { URL.revokeObjectURL(u) }
+}
+const rnMeta = r => !!r.newImg || !!r.pick || r.catOk && (!rnSame(r.catList, r.catList0) || !rnSame(r.target, r.target0) || r.draft !== r.draft0);
+function rnChanged(r) { return r.title.trim() !== r.title0 || r.name.trim() !== r.name0 || rnMeta(r) }
+function rnCount() {
+  const n = RN.rows.filter(rnChanged).length, b = rn$("rnGo");
+  if (b) { b.disabled = !n || RN.busy; b.textContent = RN.busy ? "Invio in corso…" : n ? `🚀 Applica ${n} modific${n === 1 ? "a" : "he"} (un solo commit)` : "Nessuna modifica" }
+}
+function rnScreen() {
+  let el = rn$("rnScr");
+  if (!el) { el = document.createElement("div"); el.id = "rnScr"; document.body.appendChild(el); rnBind(el); }
+  return el;
+}
+async function openGestisci(force) {
+  const c = rnRepo();
+  if (!c.token || !c.owner || !c.repo) return showStatus("Manca il Token o il repository (Configurazione, in 📷 Media)", 'error');
+  const el = rnScreen(); el.style.display = "block"; document.body.style.overflow = 'hidden';
+  if (RN.loaded && !force) { rnDraw(); return; }
+  el.innerHTML = `<div class="rn-top"><button class="rn-btn" data-rn-act="close">← Indietro</button><b>Gestione articoli</b></div><div class="rn-wrap rn-mute">Leggo l'elenco degli articoli da GitHub…</div>`;
+  try {
+    const info = await rnApi('GET', `https://api.github.com/repos/${c.full}`);
+    RN.branch = info.default_branch || 'main';
+    const tree = (await rnApi('GET', `git/trees/${encodeURIComponent(RN.branch)}?recursive=1&t=${Date.now()}`)).tree || [];
+    RN.paths = new Set(tree.map(t => t.path));
+    const posts = tree.filter(t => t.type === 'blob' && /^docs\/blog\/[^/]+\.md$/.test(t.path) && !/\/index\.md$/i.test(t.path));
+    RN.rows = posts.map(p => ({ path: p.path, sha: p.sha, name0: rnBase(p.path), name: rnBase(p.path), title0: "", title: "", draft: false, draft0: false, cat: "", catList: [], catList0: [], target: [], target0: [], catOk: false, img: "", img0: "", newImg: null, pick: null, imgs: [] }));
+    RN.loaded = true;
+    rnDraw(); rnReadAll();
+  } catch (e) {
+    el.innerHTML = `<div class="rn-top"><button class="rn-btn" data-rn-act="close">← Indietro</button><b>Gestione articoli</b></div><div class="rn-wrap"><p style="color:#b91c1c;font-weight:600">⚠️ ${rnEsc(e instanceof TypeError ? "Senza connessione o GitHub non raggiungibile" : e.message)}</p><button class="rn-btn" data-rn-act="reload">Riprova</button></div>`;
+  }
+}
+async function rnReadAll() {
+  const need = RN.rows.filter(r => !r.catOk); let n = 0;
+  await mapLimit(need, 6, async r => {
+    try {
+      const X = await rnText(r.sha), x = X.slice(0, 1500); r.imgs = rnImgs(X);
+      r.title0 = r.title = ((x.match(/^title:\s*(.+)$/m) || [])[1] || "").trim().replace(/^['"]|['"]$/g, "").replace(/''/g, "'").trim();
+      r.draft = /^draft:\s*true/m.test(x); r.draft0 = r.draft;
+      r.catList = rnList((x.match(/^category:\s*(.+)$/m) || [])[1]); r.catList0 = r.catList.slice(); r.cat = r.catList.join(", ");
+      r.target = rnList((x.match(/^class_target:\s*(.+)$/m) || [])[1]); r.target0 = r.target.slice();
+      r.img = ((x.match(/^image:\s*(.+)$/m) || [])[1] || "").trim().replace(/^['"]|['"]$/g, ""); r.img0 = r.img; r.catOk = true;
+    } catch (e) { r.err = e.message }
+    n++; const st = rn$("rnSt"); if (st) st.textContent = n < need.length ? "Leggo gli articoli… " + n + "/" + need.length : "";
+    if (n % 15 === 0 && !rnEditing()) rnDraw();
+  });
+  if (!rnEditing()) rnDraw(); else rnCount();
+}
+function rnEditing() { const ae = document.activeElement; return !!(ae && ae.closest && ae.closest('#rnScr .rn-card')); }
+function rnDraw() {
+  const el = rn$("rnScr"); if (!el || el.style.display === 'none') return;
+  const V = id => (rn$(id) && rn$(id).value) || "", qv = V("rnQ"), cf = V("rnCat"), pf = V("rnPl"), df = V("rnDr"), kf = V("rnKl");
+  RN.rows.forEach(r => { r.num = rnNum(r); r.plat = rnPlat(r) });
+  const cats = [...new Set(RN.rows.flatMap(r => r.catList))].sort((a, b) => a.localeCompare(b, "it"));
+  const allCats = [...RN_CATS, ...cats.filter(c => !RN_CATS.some(k => k.toLowerCase() === c.toLowerCase()))];
+  const meta = (r, i) => !r.catOk ? `<div class="rn-mute" style="margin-top:10px">${r.err ? "⚠️ " + rnEsc(r.err) : "Leggo categorie, classi e stato…"}</div>` :
+    `<div class="rn-meta">
+      <div><label class="rn-lb" style="margin-top:0">Categorie (anche più di una)</label><div class="rn-row">${allCats.map(c => `<label class="rn-chip"><input type="checkbox" data-rn="c" data-i="${i}" data-v="${rnEsc(c)}" ${r.catList.some(x => x.toLowerCase() === c.toLowerCase()) ? "checked" : ""}>${rnEsc(c)}</label>`).join("")}</div></div>
+      <div><label class="rn-lb" style="margin-top:0">Classi</label><div class="rn-row">${RN_CLS.map(k => `<label class="rn-chip"><input type="checkbox" data-rn="k" data-i="${i}" data-v="${k[0]}" ${r.target.some(x => x.toLowerCase() === k[0].toLowerCase()) ? "checked" : ""}>${k[1]}</label>`).join("")}</div></div>
+      <div><label class="rn-lb" style="margin-top:0">Immagine di copertina</label><div class="rn-row" style="align-items:center;gap:12px">${r.newImg ? `<img class="rn-cover sel" src="${r.newImg.url}" alt="">` : r.pick || r.img ? `<img class="rn-cover${r.pick ? " sel" : ""}" src="${rnEsc(rnImgUrl(r.pick || r.img))}" loading="lazy" alt="" onerror="this.style.opacity=.25">` : `<span class="rn-cover rn-mute" style="display:flex;align-items:center;justify-content:center;border-style:dashed">nessuna copertina</span>`}
+        <div style="display:grid;gap:6px;min-width:0" class="rn-mute"><span style="word-break:break-all">${r.newImg ? `Nuova: ${r.newImg.w}×${r.newImg.h}, ${Math.round(r.newImg.size / 1024)} KB (${r.newImg.ext})` : rnEsc(r.pick ? "Scelta tra le immagini dell'articolo: " + r.pick : r.img || "")}</span><div class="rn-row"><label class="rn-btn sm">🖼 ${r.img || r.newImg ? "Sostituisci" : "Aggiungi"}…<input type="file" accept="image/*" data-rn="i" data-i="${i}" style="display:none"></label>${r.newImg || r.pick ? `<button class="rn-btn sm" data-rn-act="imgundo" data-i="${i}">Annulla copertina</button>` : ""}</div></div></div>
+        ${r.imgs.length ? `<div style="margin-top:8px"><label class="rn-lb">Immagini nell'articolo (${r.imgs.length}): tocca per usarne una come copertina</label><div class="rn-thumbs">${r.imgs.map((u, k) => `<button type="button" class="rn-th${(r.pick || (!r.newImg && r.img)) === u ? " sel" : ""}" data-rn-act="pick" data-i="${i}" data-k="${k}" title="${rnEsc(u)}"><img src="${rnEsc(rnImgUrl(u))}" loading="lazy" alt="" onerror="this.style.opacity=.25">${u === r.img0 ? `<span>attuale</span>` : ""}</button>`).join("")}</div></div>` : ""}</div>
+      <div class="rn-row" style="align-items:center"><label class="rn-lb" style="margin:0">Stato</label><select data-rn="d" data-i="${i}"><option value="0" ${r.draft ? "" : "selected"}>Pubblicato</option><option value="1" ${r.draft ? "selected" : ""}>Bozza (nascosto sul sito)</option></select></div></div>`;
+  const card = (r, i) => `<div class="rn-card${rnChanged(r) ? " ch" : ""}" id="rnC${i}">
+    <div class="rn-tags"><b style="color:var(--text)">${r.num != null ? "n. " + r.num : "senza numero"}</b>${r.cat ? `<span class="rn-tag">${rnEsc(r.cat)}</span>` : ""}<span class="rn-tag ${r.plat === "Arduino" ? "ar" : r.plat === "micro:bit" ? "mb" : ""}">${rnEsc(r.plat)}</span><span id="rnD${i}" class="rn-tag dr" style="${r.draft ? "" : "display:none"}">bozza</span><span style="flex:1"></span><button class="rn-btn sm" data-rn-act="open" data-i="${i}" title="Apri questo articolo nell'editor">✍️ Apri nell'editor</button></div>
+    <label class="rn-lb">Titolo</label>
+    <input class="rn-in" id="rnT${i}" data-rn="t" data-i="${i}" value="${rnEsc(r.title)}" autocomplete="off">
+    <label class="rn-lb">Nome del file (docs/blog/…)</label>
+    <div class="rn-row"><input class="rn-in mono" id="rnN${i}" data-rn="n" data-i="${i}" value="${rnEsc(r.name)}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="rn-btn sm" data-rn-act="slug" data-i="${i}" title="Ricava il nome del file dal titolo">↻ dal titolo</button><button class="rn-btn sm" data-rn-act="undo" data-i="${i}" title="Annulla le modifiche di questo articolo">↩︎ Annulla</button></div>${meta(r, i)}</div>`;
+  const opt = (v, l, cur) => `<option value="${rnEsc(v)}" ${cur === v ? "selected" : ""}>${rnEsc(l)}</option>`;
+  const q = qv.toLowerCase();
+  const list = RN.rows.map((r, i) => ({ r, i })).filter(x => (!cf || (cf === "_" ? !x.r.catList.length : x.r.catList.some(c => c.toLowerCase() === cf.toLowerCase()))) && (!df || (df === "b" ? x.r.draft : !x.r.draft)) && (!kf || x.r.target.some(c => c.toLowerCase() === kf.toLowerCase())) && (!pf || x.r.plat === pf) && (!q || (x.r.title + " " + x.r.name).toLowerCase().includes(q)))
+    .sort((a, b) => (a.r.num == null) - (b.r.num == null) || (a.r.num || 0) - (b.r.num || 0) || a.r.name0.localeCompare(b.r.name0, "it"));
+  let h = `<div class="rn-top"><button class="rn-btn" data-rn-act="close">← Indietro</button><b>Gestione articoli</b><input id="rnQ" type="search" placeholder="Cerca per titolo o nome del file…" autocomplete="off" value="${rnEsc(qv)}">
+   <select id="rnPl" title="Scheda">${opt("", "Arduino e micro:bit", pf)}${opt("Arduino", "Solo Arduino", pf)}${opt("micro:bit", "Solo micro:bit", pf)}${opt("Altro", "Altro (senza scheda)", pf)}</select>
+   <select id="rnCat" title="Categoria">${opt("", "Tutte le categorie", cf)}${cats.map(c => opt(c, c, cf)).join("")}${opt("_", "(senza categoria)", cf)}</select>
+   <select id="rnDr" title="Stato">${opt("", "Bozze e pubblicati", df)}${opt("p", "Solo pubblicati", df)}${opt("b", "Solo bozze", df)}</select>
+   <select id="rnKl" title="Classe">${opt("", "Tutte le classi", kf)}${RN_CLS.map(k => opt(k[0], k[0] === "Elementari" ? "Elementari" : k[0] === "Tutti" ? "Classe: Tutti" : "Classe " + k[0], kf)).join("")}</select>
+   <button class="rn-btn sm" data-rn-act="reload" title="Rilegge l'elenco da GitHub">🔄 Aggiorna</button><span id="rnSt" class="rn-mute"></span></div>
+   <div class="rn-wrap"><p class="rn-mute" style="margin:0 0 12px">${list.length} articol${list.length === 1 ? "o" : "i"} in ordine di numero.</p>`;
+  h += list.length ? list.map(x => card(x.r, x.i)).join("") : `<p class="rn-mute">Nessun articolo con questi filtri.</p>`;
+  h += `</div><div class="rn-foot"><button class="rn-btn rn-back" data-rn-act="close" title="Torna all'editor">← Editor</button><span>Il nuovo nome cambia l'indirizzo della pagina: il vecchio link non funzionerà più. Titolo, categorie, classi, stato e copertina vengono aggiornati nell'articolo, tutto in un solo commit.</span><button class="rn-btn pri" id="rnGo" data-rn-act="go" disabled>Nessuna modifica</button></div>`;
+  const keepQ = document.activeElement && document.activeElement.id === "rnQ", sy = el.scrollTop;
+  el.innerHTML = h; rnCount();
+  if (keepQ) { const qq = rn$("rnQ"); qq.focus(); try { qq.setSelectionRange(qq.value.length, qq.value.length) } catch (e) { } }
+  el.scrollTop = sy;
+}
+function rnBusyMsg(m) { let o = rn$("rnBusy"); if (!o) { o = document.createElement("div"); o.id = "rnBusy"; (rn$("rnScr") || document.body).appendChild(o); } o.textContent = m; o.style.display = m ? "flex" : "none"; }
+function rnMark(i) { const r = RN.rows[i], c = rn$("rnC" + i); if (c && r) c.classList.toggle('ch', rnChanged(r)); rnCount(); }
+function rnBind(el) {
+  el.addEventListener('click', e => {
+    const b = e.target.closest('[data-rn-act]'); if (!b) return;
+    const A = b.dataset.rnAct, i = +b.dataset.i, r = RN.rows[i];
+    if (A === 'close') { el.style.display = 'none'; document.body.style.overflow = ''; return }
+    if (A === 'reload') { if (RN.rows.some(rnChanged) && !confirm("Hai modifiche non ancora applicate: rileggendo l'elenco le perdi. Continuo?")) return; RN.loaded = false; openGestisci(true); return }
+    if (A === 'go') { rnApply(); return }
+    if (!r) return;
+    if (A === 'slug') { r.name = rnSlug(r.title) + ".md"; const n = rn$("rnN" + i); if (n) n.value = r.name; rnMark(i); return }
+    if (A === 'undo') { r.title = r.title0; r.name = r.name0; r.catList = r.catList0.slice(); r.cat = r.catList.join(", "); r.target = r.target0.slice(); r.draft = r.draft0; r.newImg = null; r.pick = null; rnDraw(); return }
+    if (A === 'imgundo') { r.newImg = null; r.pick = null; rnDraw(); return }
+    if (A === 'pick') { const u = r.imgs[+b.dataset.k]; r.newImg = null; r.pick = (u === r.img0 || u === r.pick) ? null : u; rnDraw(); return }
+    if (A === 'open') {
+      if (rnChanged(r) && !confirm("Questo articolo ha modifiche non ancora applicate qui in Gestisci. Lo apro nell'editor così com'è su GitHub?")) return;
+      el.style.display = 'none'; document.body.style.overflow = '';
+      setFilePath(r.path); loadFromGitHub(); return
+    }
+  });
+  el.addEventListener('input', e => {
+    const t = e.target;
+    if (/^rn(Q|Cat|Pl|Dr|Kl)$/.test(t.id)) { rnDraw(); return }
+    if (!t.dataset || !t.dataset.rn || t.dataset.rn === 'i') return;
+    const i = +t.dataset.i, r = RN.rows[i]; if (!r) return; const rk = t.dataset.rn;
+    if (rk === "c" || rk === "k") { const key = rk === "c" ? "catList" : "target", v = t.dataset.v; r[key] = r[key].filter(x => x.toLowerCase() !== v.toLowerCase()); if (t.checked) r[key].push(v); if (rk === "c") r.cat = r.catList.join(", ") }
+    else if (rk === "d") { r.draft = t.value === "1"; const b = rn$("rnD" + i); if (b) b.style.display = r.draft ? "" : "none" }
+    else if (rk === "t") r.title = t.value; else if (rk === "n") r.name = t.value;
+    rnMark(i);
+  });
+  el.addEventListener('change', async e => {
+    const t = e.target;
+    if (/^rn(Cat|Pl|Dr|Kl)$/.test(t.id)) { rnDraw(); return }
+    if (t.dataset && /^[ckd]$/.test(t.dataset.rn || "")) { t.dispatchEvent(new Event('input', { bubbles: true })); return }
+    if (t.dataset && t.dataset.rn === "i" && t.files && t.files[0]) {
+      const r = RN.rows[+t.dataset.i]; if (!r) return;
+      try { showStatus("Preparo la copertina…"); r.newImg = await rnImgConv(t.files[0]); r.pick = null; rnDraw() } catch (er) { showStatus(er.message, 'error') }
+    }
+  });
+}
+async function rnApply() {
+  if (RN.busy) return; const ch = RN.rows.filter(rnChanged); if (!ch.length) return;
+  const bad = [];
+  ch.forEach(r => { const n = r.name.trim(); if (!/^[^/\\]+\.md$/i.test(n)) bad.push((r.title0 || r.name0) + ": il nome deve finire con .md e non contenere «/»"); if (!r.title.trim()) bad.push(r.name0 + ": il titolo è vuoto"); if (r.catOk && !r.catList.length) bad.push(r.name0 + ": scegli almeno una categoria"); if (!r.catOk) bad.push(r.name0 + ": non ancora letto, aspetta qualche secondo") });
+  const nn = ch.map(r => "docs/blog/" + r.name.trim()), dup = nn.find((x, i) => nn.indexOf(x) !== i); if (dup) bad.push("Due articoli hanno lo stesso nome: " + rnBase(dup));
+  ch.forEach(r => { const np = "docs/blog/" + r.name.trim(); if (np !== r.path && RN.paths.has(np) && !ch.some(o => o.path === np && "docs/blog/" + o.name.trim() !== np)) bad.push("Esiste già un file «" + r.name.trim() + "» sul sito") });
+  if (bad.length) { alert("Controlla:\n\n• " + bad.join("\n• ")); return }
+  const ren = ch.filter(r => "docs/blog/" + r.name.trim() !== r.path).length, nm = ch.filter(rnMeta).length;
+  if (!confirm("Applico " + ch.length + " modific" + (ch.length === 1 ? "a" : "he") + " in un solo commit su GitHub.\n" + (nm ? "\n" + nm + " articol" + (nm === 1 ? "o cambia" : "i cambiano") + " categorie, classi, stato o copertina.\n" : "") + (ren ? "\n" + ren + " file cambiano nome: i vecchi indirizzi non funzioneranno più.\n" : "") + "\nProcedo?")) return;
+  RN.busy = true; rnCount(); rnBusyMsg("Preparo il commit…");
+  try {
+    const ents = [];
+    for (const r of ch) {
+      const cur = await rnApi('GET', 'contents/' + r.path.split('/').map(encodeURIComponent).join('/') + '?ref=' + encodeURIComponent(RN.branch) + '&t=' + Date.now());
+      const old = b64DecodeUnicode(String(cur.content || '').replace(/\n/g, '')), P = rnFmSplit(old);
+      if (!P) throw new Error("«" + r.name0 + "» non ha l'intestazione (---): non lo tocco.");
+      const nt = r.title.trim(), oldT = ((P.fm.match(/^title:\s*(.+)$/m) || [])[1] || "").trim().replace(/^['"]|['"]$/g, "").replace(/''/g, "'");
+      let fm = P.fm, body = P.body;
+      if (nt !== r.title0) {
+        fm = /^title:/m.test(fm) ? fm.replace(/^title:.*$/m, () => "title: " + rnYq(nt)) : fm + "\ntitle: " + rnYq(nt);
+        const h1 = body.match(/^(\s*)#\s+(.*)$/m); if (h1 && h1[2].trim() === oldT) body = body.replace(/^(\s*)#\s+.*$/m, (m, sp) => sp + "# " + nt);
+      }
+      if (r.newImg) {
+        const fo = rnImgFolder(r), fn = (rnSlug(r.name.trim().replace(/\.md$/i, "")) || "articolo") + "-copertina." + r.newImg.ext, ib = await rnApi("POST", "git/blobs", { content: r.newImg.b64, encoding: "base64" });
+        ents.push({ path: "docs/public/" + fo + "/" + fn, mode: "100644", type: "blob", sha: ib.sha }); r.newImgPath = "/" + fo + "/" + fn; fm = rnSetFm(fm, "image", r.newImgPath);
+      } else if (r.pick) { r.newImgPath = r.pick; fm = rnSetFm(fm, "image", r.pick) }
+      if (!rnSame(r.catList, r.catList0)) fm = rnSetFm(fm, "category", rnCatVal(r.catList));
+      if (!rnSame(r.target, r.target0)) fm = rnSetFm(fm, "class_target", '"' + rnTg(r.target) + '"');
+      if (r.draft !== r.draft0) fm = rnSetFm(fm, "draft", r.draft ? "true" : "false");
+      const txt = "---\n" + fm + "\n---\n" + body, np = "docs/blog/" + r.name.trim(), bl = await rnApi("POST", "git/blobs", { content: b64EncodeUnicode(txt), encoding: "base64" });
+      ents.push({ path: np, mode: "100644", type: "blob", sha: bl.sha }); r.newSha = bl.sha;
+      if (np !== r.path) ents.push({ path: r.path, mode: "100644", type: "blob", sha: null });
+    }
+    rnBusyMsg("Invio il commit a GitHub…");
+    const kinds = [ch.some(r => r.name.trim() !== r.name0) && "nome", ch.some(r => r.title.trim() !== r.title0) && "titolo", ch.some(r => !rnSame(r.catList, r.catList0)) && "categorie", ch.some(r => !rnSame(r.target, r.target0)) && "classi", ch.some(r => r.draft !== r.draft0) && "stato", ch.some(r => r.newImg || r.pick) && "copertina"].filter(Boolean);
+    const names = ch.slice(0, 4).map(r => r.name.trim().replace(/\.md$/i, "")).join(", ") + (ch.length > 4 ? "…" : "");
+    const msg = "Aggiorna " + kinds.join(", ") + (ch.length === 1 ? " di " + names : " di " + ch.length + " articoli: " + names);
+    for (let a = 0; a < 2; a++) {
+      const head = (await rnApi("GET", "git/ref/heads/" + encodeURIComponent(RN.branch))).object.sha, cm = await rnApi("GET", "git/commits/" + head),
+        tree = await rnApi("POST", "git/trees", { base_tree: cm.tree.sha, tree: ents }),
+        co = await rnApi("POST", "git/commits", { message: msg, tree: tree.sha, parents: [head] });
+      try { await rnApi("PATCH", "git/refs/heads/" + encodeURIComponent(RN.branch), { sha: co.sha }); break } catch (e) { if (a === 1 || (e.status !== 422 && e.status !== 409)) throw e }
+    }
+    let reopen = false;
+    ch.forEach(r => {
+      const np = "docs/blog/" + r.name.trim();
+      if (loadedPath && loadedPath === r.path) { reopen = true; if (np !== r.path) { loadedPath = np; setFilePath(np); } }
+      if (np !== r.path) { RN.paths.delete(r.path); RN.paths.add(np); r.path = np }
+      if (r.newSha) r.sha = r.newSha;
+      r.title0 = r.title = r.title.trim(); r.name0 = r.name = r.name.trim(); r.catList0 = r.catList.slice(); r.target0 = r.target.slice(); r.draft0 = r.draft;
+      if (r.newImg || r.pick) { r.img = r.img0 = r.newImgPath; if (r.newImg && !r.imgs.includes(r.img)) r.imgs.unshift(r.img); r.newImg = null; r.pick = null }
+    });
+    showStatus("✅ Commit fatto: " + ch.length + " articol" + (ch.length === 1 ? "o aggiornato" : "i aggiornati") + " (il sito si aggiorna dopo la pubblicazione)" + (reopen ? ". L'articolo aperto nell'editor è cambiato: riaprilo con «Apri» prima di salvarlo." : ""));
+  } catch (e) { showStatus("⚠️ " + (e instanceof TypeError ? "Senza connessione: nessuna modifica inviata" : e.message), 'error') }
+  finally { RN.busy = false; rnBusyMsg(""); rnDraw() }
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && rn$('rnScr') && rn$('rnScr').style.display === 'block' && !document.querySelector('.modal:not(.hidden)')) { rn$('rnScr').style.display = 'none'; document.body.style.overflow = ''; } });
+
 </script>
 </body>
 </html>
